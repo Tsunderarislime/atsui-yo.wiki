@@ -8,7 +8,7 @@
 # Getting Started
 After you have cloned this repository, open *config_template.yaml*.
 
-![config_template.yaml](https://i.imgur.com/NtoTJR1.png)
+![config_template.yaml](https://i.imgur.com/lotBw9h.png)
 
 These fields need to be modified in order to get the bot up and running.
 ### key
@@ -20,8 +20,12 @@ This is the channel ID of the channel that you want this bot to send the daily r
 ### meteo
 Here is a guide for what you need to select in order to generate an Open-Meteo Forecast API URL that this bot can use:
 
-LINK
+[GUIDE](https://github.com/Tsunderarislime/atsui-yo/wiki/Open%E2%80%90Meteo-Forecast-API-URL)
 
 ---
 
-Once you have filled in those fields in the YAML, save the file as **config.yaml** and place it in the same folder as **main.py**.
+Once you have filled in those fields in the YAML, save the file as *config.yaml* and place it in the same folder as *main.py*.
+
+Here is what a completed *config.yaml* setup may look like:
+
+![Completed config.yaml](https://i.imgur.com/8xRWIAV.png)
