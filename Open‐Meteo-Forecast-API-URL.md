@@ -8,7 +8,7 @@ Once you are there, you will need to enter your location and select a bunch of p
 ### Additional Variables
 - ☑️ **Is Day or Night**
 
-![Location + Hourly](https://i.imgur.com/5aozNxh.png)
+![Location + Hourly](https://i.imgur.com/PSOEpaj.png)
 On the top right, you can search for your location and it will automatically fill out the **Latitude** and **Longitude** boxes.
 
 ## Daily Weather Variables
